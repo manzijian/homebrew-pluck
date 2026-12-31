@@ -1,6 +1,6 @@
 cask "pluck" do
-  version "1.0.2"
-  sha256 "03aa79700cd9d9bd0b0dda7af9367591358ead7a356324e631332c636721a5d9"
+  version "1.0.3"
+  sha256 "4ef6b20578cd53a7dfa0e4a2b9d18fab4cd0acc0ed0803a5017119226181ec00"
 
   url "https://github.com/manzijian/Pluck/releases/download/v#{version}/Pluck-v#{version}-macOS.zip"
   name "Pluck"
